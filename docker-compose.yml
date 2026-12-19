@@ -1,11 +1,10 @@
-version: "3"
-
 services:
-  libram-api-mcp:
+  libram-mcp:
     build:
       context: .
       network: host
-    image: libram-api-mcp:latest
+    image: libram-mcp:latest
+    container_name: libram-mcp
     environment:
       - HOST:0.0.0.0
       - LIBRAM_DB
